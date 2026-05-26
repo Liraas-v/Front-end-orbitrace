@@ -64,3 +64,79 @@ header {
 .nav-lista a:hover {
   color: var(--cor-texto);
 }
+
+/* ── HERO ── */
+#hero {
+  background-color: var(--cor-fundo);
+  border-bottom: 1px solid var(--cor-superficie);
+}
+
+.secao-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: var(--espaco-secao) 2rem;
+}
+
+.hero-label {
+  display: block;
+  font-size: 0.7rem;
+  letter-spacing: 3px;
+  color: var(--cor-accent);
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+
+.hero-titulo {
+  font-family: var(--fonte-titulo);
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 900;
+  line-height: 1.1;
+  color: var(--cor-texto);
+  margin-bottom: 1.25rem;
+}
+
+.destaque-accent {
+  color: var(--cor-accent);
+}
+
+.hero-subtitulo {
+  font-size: 1rem;
+  color: var(--cor-texto-mute);
+  max-width: 580px;
+  margin-bottom: 2rem;
+  line-height: 1.7;
+}
+
+.hero-botoes {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.btn-primario {
+  background-color: var(--cor-accent);
+  color: #ffffff;
+  padding: 0.75rem 1.5rem;
+  border-radius: var(--raio);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: opacity 0.2s;
+}
+
+.btn-primario:hover { opacity: 0.85; }
+
+.btn-secundario {
+  border: 1px solid var(--cor-accent);
+  color: var(--cor-accent);
+  padding: 0.75rem 1.5rem;
+  border-radius: var(--raio);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: background-color 0.2s;
+}
+
+.btn-secundario:hover {
+  background-color: rgba(37, 99, 235, 0.1);
+}
