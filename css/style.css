@@ -20,3 +20,47 @@ body {
   font-family: var(--fonte-corpo);
   line-height: 1.6;
 }
+
+/* ── HEADER ── */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: var(--cor-fundo);
+  border-bottom: 1px solid var(--cor-superficie);
+}
+
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.header-logo {
+  font-family: var(--fonte-titulo);
+  font-weight: 800;
+  font-size: 1rem;
+  color: var(--cor-accent);
+  text-decoration: none;
+  letter-spacing: 3px;
+}
+
+.nav-lista {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-lista a {
+  color: var(--cor-texto-mute);
+  text-decoration: none;
+  font-size: 0.875rem;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.nav-lista a:hover {
+  color: var(--cor-texto);
+}
