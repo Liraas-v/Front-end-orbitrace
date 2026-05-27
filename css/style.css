@@ -141,3 +141,70 @@ header {
 .btn-secundario:hover {
   background-color: var(--cor-accent-sutil);
 }
+
+/* ── ESTILOS GERAIS DE SEÇÃO ── */
+.secao-label {
+  display: block;
+  font-size: 0.7rem;
+  letter-spacing: 2px;
+  color: var(--cor-accent);
+  text-transform: uppercase;
+  margin-bottom: 0.5rem;
+}
+
+.secao-titulo {
+  font-family: var(--fonte-titulo);
+  font-size: clamp(1.4rem, 3vw, 2rem);
+  font-weight: 800;
+  color: var(--cor-texto);
+  margin-bottom: 1rem;
+  line-height: 1.2;
+}
+
+.secao-texto {
+  color: var(--cor-texto-mute);
+  font-size: 0.95rem;
+  line-height: 1.7;
+  max-width: 680px;
+  margin-bottom: 2rem;
+}
+
+/* ── SEÇÃO PROBLEMA ── */
+#problema {
+  background-color: var(--cor-fundo);
+  border-bottom: 1px solid var(--cor-superficie);
+}
+
+.cards-dados {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.card-dado {
+  background-color: var(--cor-superficie);
+  border-radius: var(--raio);
+  padding: 1.25rem;
+  flex: 1;
+  min-width: 150px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.card-numero {
+  font-family: var(--fonte-titulo);
+  font-size: clamp(1.4rem, 3vw, 2rem);
+  font-weight: 800;
+  color: var(--cor-accent);
+}
+
+.card-numero.vermelho {
+  color: var(--cor-alerta);
+}
+
+.card-descricao {
+  font-size: 0.78rem;
+  color: var(--cor-texto-mute);
+  line-height: 1.4;
+}
