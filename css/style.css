@@ -208,3 +208,50 @@ header {
   color: var(--cor-texto-mute);
   line-height: 1.4;
 }
+
+/* ── FUNDO ALTERNADO (seções pares) ── */
+.fundo-alternado {
+  background-color: var(--cor-alternada);
+  border-bottom: 1px solid var(--cor-superficie);
+}
+
+/* ── CARDS TECNOLOGIA ── */
+.cards-tecnologia {
+  display: flex;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+}
+
+.card-tec {
+  background-color: var(--cor-fundo);
+  border: 1px solid var(--cor-superficie);
+  border-radius: var(--raio);
+  padding: 1.5rem;
+  flex: 1;
+  min-width: 220px;
+  transition: border-color 0.2s;
+}
+
+.card-tec:hover {
+  border-color: var(--cor-accent);
+}
+
+.card-tec-icone {
+  width: 32px;
+  height: 32px;
+  margin-bottom: 0.75rem;
+}
+
+.card-tec-titulo {
+  font-family: var(--fonte-titulo);
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--cor-texto);
+  margin-bottom: 0.5rem;
+}
+
+.card-tec-desc {
+  font-size: 0.85rem;
+  color: var(--cor-texto-mute);
+  line-height: 1.6;
+}
