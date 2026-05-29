@@ -255,3 +255,58 @@ header {
   color: var(--cor-texto-mute);
   line-height: 1.6;
 }
+
+/* ── SEÇÃO OBJETIVOS ── */
+#objetivos {
+  background-color: var(--cor-fundo);
+  border-bottom: 1px solid var(--cor-superficie);
+}
+
+.cards-satelite {
+  display: flex;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+}
+
+.card-sat {
+  background-color: var(--cor-superficie);
+  border-left: 3px solid var(--cor-accent);
+  border-radius: 0 var(--raio) var(--raio) 0;
+  padding: 1.5rem;
+  flex: 1;
+  min-width: 220px;
+}
+
+.card-sat-nome {
+  font-family: var(--fonte-titulo);
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: var(--cor-texto);
+  margin-bottom: 0.25rem;
+}
+
+.card-sat-info {
+  font-size: 0.8rem;
+  color: var(--cor-accent);
+  margin-bottom: 0.75rem;
+}
+
+.card-sat-dados {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.card-sat-dados li {
+  font-size: 0.82rem;
+  color: var(--cor-texto-mute);
+  padding-left: 0.75rem;
+  position: relative;
+}
+
+.card-sat-dados li::before {
+  content: '·';
+  position: absolute;
+  left: 0;
+  color: var(--cor-accent);
+}
