@@ -310,3 +310,85 @@ header {
   left: 0;
   color: var(--cor-accent);
 }
+
+/* ── SEÇÃO PÚBLICO-ALVO ── */
+.chips-publico {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.chip {
+  background-color: var(--cor-fundo);
+  border: 1px solid var(--cor-superficie);
+  border-radius: var(--raio);
+  padding: 1rem 1.25rem;
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.chip-emoji {
+  font-size: 1.4rem;
+  flex-shrink: 0;
+}
+
+.chip strong {
+  display: block;
+  font-family: var(--fonte-titulo);
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--cor-texto);
+  margin-bottom: 0.2rem;
+}
+
+.chip span {
+  font-size: 0.83rem;
+  color: var(--cor-texto-mute);
+}
+
+/* ── SEÇÃO BENEFÍCIOS ── */
+#beneficios {
+  background-color: var(--cor-fundo);
+  border-bottom: 1px solid var(--cor-superficie);
+}
+
+.cards-beneficio {
+  display: flex;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+}
+
+.card-ben {
+  background-color: var(--cor-superficie);
+  border-radius: var(--raio);
+  padding: 1.5rem;
+  flex: 1;
+  min-width: 200px;
+  text-align: center;
+  transition: transform 0.2s;
+}
+
+.card-ben:hover {
+  transform: translateY(-4px);
+}
+
+.card-ben-emoji {
+  display: block;
+  font-size: 2rem;
+  margin-bottom: 0.75rem;
+}
+
+.card-ben-titulo {
+  font-family: var(--fonte-titulo);
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--cor-texto);
+  margin-bottom: 0.5rem;
+}
+
+.card-ben-desc {
+  font-size: 0.82rem;
+  color: var(--cor-texto-mute);
+  line-height: 1.6;
+}
