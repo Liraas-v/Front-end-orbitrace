@@ -420,3 +420,33 @@ header {
   color: var(--cor-texto-mute);
   line-height: 1.7;
 }
+
+/* ── RODAPÉ ── */
+footer {
+  background-color: var(--cor-fundo);
+  border-top: 1px solid var(--cor-superficie);
+}
+
+.rodape-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.5rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.rodape-logo {
+  font-family: var(--fonte-titulo);
+  font-weight: 800;
+  font-size: 0.9rem;
+  color: var(--cor-accent);
+  letter-spacing: 2px;
+}
+
+.rodape-info {
+  font-size: 0.78rem;
+  color: var(--cor-texto-mute);
+}
