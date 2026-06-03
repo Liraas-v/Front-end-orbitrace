@@ -72,6 +72,28 @@ header {
   border-bottom: 1px solid var(--cor-superficie);
 }
 
+.hero-conteudo {
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+}
+
+.hero-texto {
+  flex: 1;
+  min-width: 0;
+}
+
+.hero-visual {
+  flex: 0 0 420px;
+}
+
+.hero-img {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  display: block;
+}
+
 .secao-container {
   max-width: 1200px;
   margin: 0 auto;
@@ -167,6 +189,25 @@ header {
   line-height: 1.7;
   max-width: 680px;
   margin-bottom: 2rem;
+}
+
+.secao-figura {
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+}
+
+.img-secao {
+  width: 100%;
+  height: auto;
+  border-radius: var(--raio);
+  display: block;
+}
+
+.secao-figura figcaption {
+  font-size: 0.75rem;
+  color: var(--cor-texto-mute);
+  margin-top: 0.5rem;
+  text-align: center;
 }
 
 /* ── SEÇÃO PROBLEMA ── */
@@ -329,8 +370,12 @@ header {
 }
 
 .chip-emoji {
-  font-size: 1.4rem;
+  width: 24px;
+  height: 24px;
+  color: var(--cor-accent);
   flex-shrink: 0;
+  display: flex;
+  align-items: center;
 }
 
 .chip strong {
@@ -374,9 +419,10 @@ header {
 }
 
 .card-ben-emoji {
-  display: block;
-  font-size: 2rem;
+  display: flex;
+  justify-content: center;
   margin-bottom: 0.75rem;
+  color: var(--cor-accent);
 }
 
 .card-ben-titulo {
