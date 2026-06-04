@@ -90,8 +90,9 @@ header {
 .hero-img {
   width: 100%;
   height: auto;
-  border-radius: 12px;
+  border-radius: 50%;
   display: block;
+  mix-blend-mode: screen;
 }
 
 .secao-container {
@@ -495,4 +496,53 @@ footer {
 .rodape-info {
   font-size: 0.78rem;
   color: var(--cor-texto-mute);
+}
+
+/* ── RESPONSIVIDADE ── */
+@media (max-width: 768px) {
+  .hero-conteudo {
+    flex-direction: column-reverse;
+  }
+
+  .hero-visual {
+    flex: 1;
+    width: 60%;
+    margin: 0 auto;
+  }
+
+  .hero-titulo {
+    font-size: clamp(1.6rem, 7vw, 2.5rem);
+  }
+
+  .nav-lista {
+    gap: 0.75rem;
+    flex-wrap: wrap;
+  }
+
+  .header-container {
+    flex-direction: column;
+    gap: 0.75rem;
+    padding: 0.75rem 1rem;
+  }
+
+  .secao-container {
+    padding: 2.5rem 1rem;
+  }
+
+  .cards-dados,
+  .cards-tecnologia,
+  .cards-satelite,
+  .cards-beneficio {
+    flex-direction: column;
+  }
+
+  .chips-publico .chip {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .rodape-container {
+    flex-direction: column;
+    text-align: center;
+  }
 }
