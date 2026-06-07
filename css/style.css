@@ -217,6 +217,23 @@ header {
   border-bottom: 1px solid var(--cor-superficie);
 }
 
+.problema-layout {
+  display: flex;
+  gap: 2.5rem;
+  align-items: flex-start;
+}
+
+.problema-texto {
+  flex: 1;
+  min-width: 0;
+}
+
+.problema-figura {
+  flex: 0 0 380px;
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
 .cards-dados {
   display: flex;
   gap: 1rem;
@@ -482,7 +499,7 @@ footer {
   justify-content: space-between;
   align-items: center;
   flex-wrap: wrap;
-  gap: 0.5rem;
+  gap: 1rem;
 }
 
 .rodape-logo {
@@ -491,6 +508,40 @@ footer {
   font-size: 0.9rem;
   color: var(--cor-accent);
   letter-spacing: 2px;
+}
+
+.rodape-integrantes {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.rodape-integrantes p {
+  font-size: 0.78rem;
+  color: var(--cor-texto-mute);
+  line-height: 1.5;
+}
+
+.rodape-direita {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.5rem;
+}
+
+.rodape-github {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: var(--cor-texto-mute);
+  text-decoration: none;
+  font-size: 0.82rem;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.rodape-github:hover {
+  color: var(--cor-texto);
 }
 
 .rodape-info {
@@ -529,6 +580,15 @@ footer {
     padding: 2.5rem 1rem;
   }
 
+  .problema-layout {
+    flex-direction: column;
+  }
+
+  .problema-figura {
+    flex: 1;
+    width: 100%;
+  }
+
   .cards-dados,
   .cards-tecnologia,
   .cards-satelite,
@@ -544,5 +604,9 @@ footer {
   .rodape-container {
     flex-direction: column;
     text-align: center;
+  }
+
+  .rodape-direita {
+    align-items: center;
   }
 }

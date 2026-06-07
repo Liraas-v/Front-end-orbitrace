@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Orbitrace — Rastreador de Detritos Espaciais Brasileiros</title>
+    <title>Orbitrace: Rastreador de Detritos Espaciais Brasileiros</title>
     <link rel="stylesheet" href="css/reset.css" />
     <link rel="stylesheet" href="css/style.css" />
   </head>
@@ -35,7 +35,7 @@
             </h1>
             <p class="hero-subtitulo">
               Orbitrace monitora detritos em órbita e calcula risco de colisão
-              para CBERS-4A, Amazonia-1 e SCD-2 — open source, em português, para
+              para CBERS-4A, Amazonia-1 e SCD-2. Open source, em português, para
               quem protege o patrimônio espacial brasileiro.
             </p>
             <div class="hero-botoes">
@@ -58,38 +58,42 @@
           <h2 class="secao-titulo">
             O Brasil não monitora seus próprios satélites
           </h2>
-          <p class="secao-texto">
-            Universidades, AEB e startups espaciais dependem de ferramentas
-            americanas que custam US$ 20.000+/ano por licença. O Orbitrace
-            preenche essa lacuna com dados públicos do Celestrak e Space-Track,
-            código auditável e interface em português.
-          </p>
-          <div class="cards-dados">
-            <div class="card-dado">
-              <span class="card-numero">~27.000</span>
-              <span class="card-descricao">detritos rastreados pela NORAD</span>
+          <div class="problema-layout">
+            <div class="problema-texto">
+              <p class="secao-texto">
+                Universidades, AEB e startups espaciais dependem de ferramentas
+                americanas que custam US$ 20.000+/ano por licença. O Orbitrace
+                preenche essa lacuna com dados públicos do Celestrak e Space-Track,
+                código auditável e interface em português.
+              </p>
+              <div class="cards-dados">
+                <div class="card-dado">
+                  <span class="card-numero">~27.000</span>
+                  <span class="card-descricao">detritos rastreados pela NORAD</span>
+                </div>
+                <div class="card-dado">
+                  <span class="card-numero vermelho">500.000+</span>
+                  <span class="card-descricao">fragmentos invisíveis ao radar</span>
+                </div>
+                <div class="card-dado">
+                  <span class="card-numero">27.000 km/h</span>
+                  <span class="card-descricao">velocidade orbital em LEO</span>
+                </div>
+                <div class="card-dado">
+                  <span class="card-numero">US$ 250mi</span>
+                  <span class="card-descricao">custo estimado do CBERS-4A</span>
+                </div>
+              </div>
             </div>
-            <div class="card-dado">
-              <span class="card-numero vermelho">500.000+</span>
-              <span class="card-descricao">fragmentos invisíveis ao radar</span>
-            </div>
-            <div class="card-dado">
-              <span class="card-numero">27.000 km/h</span>
-              <span class="card-descricao">velocidade orbital em LEO</span>
-            </div>
-            <div class="card-dado">
-              <span class="card-numero">US$ 250mi</span>
-              <span class="card-descricao">custo estimado do CBERS-4A</span>
-            </div>
+            <figure class="secao-figura problema-figura">
+              <img
+                src="img/debris-orbit.png"
+                alt="Visualização da concentração de detritos espaciais em órbita terrestre baixa (LEO)"
+                class="img-secao"
+              />
+              <figcaption>Distribuição de detritos catalogados em órbita terrestre. Fonte: ESA / NORAD</figcaption>
+            </figure>
           </div>
-          <figure class="secao-figura">
-            <img
-              src="img/debris-orbit.png"
-              alt="Visualização da concentração de detritos espaciais em órbita terrestre baixa (LEO)"
-              class="img-secao"
-            />
-            <figcaption>Distribuição de detritos catalogados em órbita terrestre — fonte: ESA / NORAD</figcaption>
-          </figure>
         </div>
       </section>
       <section id="tecnologia" class="fundo-alternado">
@@ -107,7 +111,7 @@
               alt="Satélite CBERS-4A em órbita — um dos três ativos espaciais brasileiros monitorados pelo Orbitrace"
               class="img-secao"
             />
-            <figcaption>Satélite CBERS-4A em órbita — fonte: AEB / INPE</figcaption>
+            <figcaption>Satélite CBERS-4A em órbita. Fonte: AEB / INPE</figcaption>
           </figure>
           <div class="cards-tecnologia">
             <div class="card-tec">
@@ -336,10 +340,25 @@
     <footer id="rodape">
       <div class="rodape-container">
         <span class="rodape-logo">ORBITRACE</span>
-        <p class="rodape-info">
-          Daniel · Lira · Pedro T. · Pedro P. — Global Solution 2026 · FIAP ·
-          Engenharia de Software · ODS 9
-        </p>
+        <div class="rodape-integrantes">
+          <p>Pedro Passos Corsini — RM: 573493</p>
+          <p>Pedro Thyago Araújo dos Santos — RM: 570939</p>
+          <p>Daniel Gomes Torres — RM: 573436</p>
+          <p>Henrique Lira — RM: 571009</p>
+        </div>
+        <div class="rodape-direita">
+          <a
+            href="https://github.com/Liraas-v/LANDING-PAGE-ORBITAL-WATCH"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="rodape-github"
+            aria-label="Repositório no GitHub"
+          >
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.942.359.31.678.921.678 1.856 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/></svg>
+            <span>GitHub</span>
+          </a>
+          <p class="rodape-info">Global Solution 2026 · FIAP · Engenharia de Software · ODS 9</p>
+        </div>
       </div>
     </footer>
   </body>
