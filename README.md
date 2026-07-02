@@ -1,16 +1,3 @@
-<div align="center">
-
-![Header](https://capsule-render.vercel.app/api?type=wave&color=ED1C24&height=130&section=header&text=Front-end+Orbitrace&fontSize=36&fontColor=ffffff)
-
-![FIAP](https://img.shields.io/badge/FIAP-2026-ED1C24?style=flat)
-![Global Solution](https://img.shields.io/badge/Global%20Solution-2026-ED1C24?style=flat)
-![ODS](https://img.shields.io/badge/ODS%209-Ind%C3%BAstria%20%26%20Inova%C3%A7%C3%A3o-555?style=flat)
-![HTML](https://img.shields.io/badge/HTML%2FCSS-Web-555?style=flat)
-
-</div>
-
----
-
 ## Sobre o Projeto
 
 O **Orbitrace** é um sistema de monitoramento de detritos espaciais desenvolvido como projeto acadêmico na **FIAP**, no contexto da **Global Solution 2026**, alinhado ao **ODS 9 da ONU** (Indústria, Inovação e Infraestrutura). A proposta nasce de um problema concreto: o Brasil possui três satélites ativos em órbita — CBERS-4A, Amazonia-1 e SCD-2 — mas não dispõe de ferramentas nacionais dedicadas ao monitoramento de riscos de colisão com detritos espaciais.
