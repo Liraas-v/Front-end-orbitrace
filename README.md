@@ -66,8 +66,3 @@ Front-end-orbitrace/
 
 ---
 
-<div align="center">
-
-![Footer](https://capsule-render.vercel.app/api?type=wave&color=ED1C24&height=80&section=footer)
-
-</div>
