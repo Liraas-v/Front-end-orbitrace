@@ -30,8 +30,8 @@ O projeto exercita habilidades fundamentais do desenvolvimento web front-end, in
 
 ```bash
 # Clone o repositório
-git clone https://github.com/Liraas-v/Front-end-orbitrace
-cd Front-end-orbitrace
+git clone https://github.com/Liraas-v/Landing-page-orbitrace
+cd Landing-page-orbitrace
 
 # Abra o arquivo principal no navegador
 # Ou use Live Server no VS Code
@@ -56,12 +56,10 @@ Acesse também a versão publicada:
 ## Estrutura do Projeto
 
 ```
-Front-end-orbitrace/
+Landing-page-orbitrace/
 ├── css/              # Estilos da aplicação
 ├── img/              # Imagens e assets
-├── index.html        # Página principal
-├── integrantes.txt   # Lista de integrantes
-└── link_github.txt   # Referência do repositório
+└── index.html        # Página principal
 ```
 
 ---
